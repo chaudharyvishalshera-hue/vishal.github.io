@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vishal | Full Stack Developer</title>
+<meta name="claude:search" content="A one-page developer portfolio with projects, skills, internship experience, education and contact links. Clean layout with a dark blue header panel, in light and dark themes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{--bg:#f3f6fb;--ink:#14213d;--soft:#4b5875;--line:#cbd5e8;--hero:#1b2a6b;--accent:#2f4bd8;--sun:#ffc43d;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1530;--ink:#e9edf8;--soft:#aab4d0;--line:#2b3761;--hero:#1b2a6b;--accent:#9db0ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1530;--ink:#e9edf8;--soft:#aab4d0;--line:#2b3761;--accent:#9db0ff;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.075rem/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:60rem;margin:auto;padding:0 1.25rem}
+header{background:var(--hero);color:#fff;padding:1.25rem 0 4rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:flex-end}
+a{color:var(--accent)}
+header a{color:#fff}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(4rem,17vw,9.5rem);margin:2.5rem 0 .5rem;letter-spacing:-.03em}
+.role{font-size:1.5rem;color:var(--sun);font-weight:600;margin:0}
+header p{max-width:36rem}
+.btn{display:inline-block;background:var(--sun);color:#14213d;padding:.65rem 1.2rem;border-radius:6px;font-weight:600;text-decoration:none;margin:.5rem 1rem 0 0}
+header a.btn{color:#14213d}
+section{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;padding:3rem 0;border-bottom:1px solid var(--line)}
+h2{margin:0;font-size:1.6rem}
+h3{margin:0 0 .25rem;font-size:1.4rem}
+article+article{margin-top:2.5rem}
+.meta{color:var(--soft);margin:0}
+ul{padding-left:1.1rem;margin:.5rem 0}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 1rem;color:var(--soft)}
+header{background:radial-gradient(circle at 85% 20%,#5b4bdb 0,transparent 45%),radial-gradient(circle at 10% 100%,#0f766e 0,transparent 40%),#152158}
+.hero{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center}
+pre{margin:0;background:#0b1233;border:1px solid #ffffff33;border-radius:12px;padding:1.5rem;font:.9rem/1.8 ui-monospace,monospace;color:#cdd6ff;transform:rotate(2deg);box-shadow:0 24px 50px #0006;max-width:100%;overflow-x:auto}
+pre b{color:#ffc43d;font-weight:400}pre i{color:#7ee0c3;font-style:normal}
+#projects article{padding:1.5rem;border-radius:14px;color:#fff;background:linear-gradient(135deg,#2f3fb8,#6d3fc4);transition:transform .2s}
+#projects article+article{margin-top:1.5rem;background:linear-gradient(135deg,#0f6b66,#1d4f91)}
+#projects article:hover{transform:translateY(-4px)}
+#projects .meta{color:#ffe29a;font-weight:600}
+dd{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+dd span{border:1px solid var(--line);border-radius:99px;padding:.15rem .85rem;color:var(--ink);background:#7f93ff1f}
+h2::after{content:"";display:block;width:2.5rem;height:5px;border-radius:5px;background:#ffc43d;margin-top:.6rem}
+@media(max-width:52rem){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+#experience article,.edu article,.certs li,#contact>div{background:#7f93ff1a;border:1px solid var(--line);border-left:6px solid #6d3fc4;border-radius:14px;padding:1.25rem 1.5rem}
+.edu article{border-left-color:#0f9f8f}
+.certs ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.certs li{border-left-color:#ffc43d;font-weight:600}
+#contact>div{color:#fff;background:linear-gradient(135deg,#2f3fb8,#6d3fc4);border:0}
+#contact>div a{color:#ffe29a;font-weight:600}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+footer{padding:2rem 0;color:var(--soft)}
+@media(max-width:42rem){section{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div>
+<h1>Vishal</h1>
+<p class="role">Full stack developer</p>
+<p>Computer Science student at Galgotias University, graduating in 2027. I build web applications with Java, Spring Boot, React.js and REST APIs.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn" href="mailto:chaudharyvishalshera@gmail.com">Email me</a>
+</div>
+<pre aria-hidden="true"><b>const</b> developer = {
+  name: <i>"Vishal"</i>,
+  frontend: <i>"React.js"</i>,
+  backend: <i>"Spring Boot"</i>,
+  language: <i>"Java"</i>,
+  graduating: <i>2027</i>
+};</pre>
+</div></div></header>
+<main class="wrap">
+<section id="projects"><h2>Projects</h2><div>
+<article><h3>Expense tracker and finance manager</h3>
+<p class="meta">React.js, Node.js, Express.js, MongoDB</p>
+<ul><li>Tracks income, categorises expenses and monitors budgets.</li><li>REST APIs for secure authentication and transaction management.</li><li>Responsive dashboards with interactive charts of spending trends and monthly summaries.</li></ul></article>
+<article><h3>Fake news detection</h3>
+<p class="meta">Python, NLP, Scikit-learn, Pandas</p>
+<ul><li>Classifies news articles as real or fake using machine learning.</li><li>Text preprocessing with tokenisation and stop-word removal.</li><li>Simple interface for real-time prediction.</li></ul></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><dl>
+<dt>Languages</dt><dd><span>Java</span><span>JavaScript</span><span>SQL</span><span>Python</span></dd>
+<dt>Frontend</dt><dd><span>React.js</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span></dd>
+<dt>Backend</dt><dd><span>Spring Boot</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span></dd>
+<dt>Tools</dt><dd><span>Git and GitHub</span><span>Postman</span><span>Maven</span><span>Claude AI</span><span>Antigravity</span></dd>
+<dt>Foundations</dt><dd><span>Data structures</span><span>Object-oriented programming</span><span>Database design</span></dd>
+</dl></section>
+<section id="experience"><h2>Experience</h2><article>
+<h3>Software developer intern</h3>
+<p class="meta">Sony Enterprises, Noida. August to October 2025</p>
+<ul><li>Helped develop and maintain responsive web apps with HTML, CSS, JavaScript and Bootstrap.</li><li>Worked with the team on user-friendly interfaces.</li><li>Took part in debugging, testing and performance optimisation.</li></ul>
+</article></section>
+<section class="edu"><h2>Education</h2><div>
+<article><h3>B.Tech, Computer Science</h3><p class="meta">Galgotias University, Greater Noida. 2023 to 2027</p></article>
+</div></section>
+<section class="certs"><h2>Certifications</h2><ul><li>MERN Stack Developer Trainee</li><li>Full Stack Developer, EduSkills</li></ul></section>
+<section id="contact"><h2>Contact</h2><div>
+<p>I'm open to internships and entry-level developer roles.</p>
+<p><a href="mailto:chaudharyvishalshera@gmail.com">chaudharyvishalshera@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/vishal-vishal-814253395" target="_blank" rel="noopener">LinkedIn profile</a></p>
+</div></section>
+<footer>Vishal, 2026</footer>
+</main>
+</body>
+</html>
